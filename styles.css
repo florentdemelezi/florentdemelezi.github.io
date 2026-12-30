@@ -26,3 +26,16 @@
 .service-card{min-height:220px;padding:23px}
 @media(max-width:820px){.hero{padding-top:45px;padding-bottom:52px}.hero-visual{height:380px}}
 @media(max-width:640px){.hero{padding-top:38px;padding-bottom:48px}.hero-visual{height:300px}.intro-section{padding-top:52px;padding-bottom:58px}.focus-section{padding:52px 0 58px}.pillar-grid{grid-template-columns:1fr}.pillar-card{min-height:0;padding:22px}.pillar-symbol{margin:15px 0 8px}.research-section{padding-top:55px;padding-bottom:58px}.page-main{padding-top:42px;padding-bottom:55px}}
+
+/* Simplified contact details and social profiles */
+.contact-details{padding:24px clamp(24px,4vw,48px)}
+.contact-item{display:block;padding:17px 0}
+.contact-item>div{display:flex;flex-direction:column;align-items:flex-start;gap:5px}
+.contact-item .contact-label{margin-bottom:2px}
+.contact-email-row{padding-top:10px;padding-bottom:20px}
+.email-address{font-size:clamp(18px,2vw,23px)!important;letter-spacing:-.025em;font-weight:600!important;color:var(--deep);overflow-wrap:anywhere}
+.contact-item small{font-size:11px;color:var(--muted)}
+.social-link-list{display:flex;flex-wrap:wrap;gap:8px 18px;margin-top:7px}
+.social-link-list a{font-size:12px!important;font-weight:600!important;color:var(--green);border-bottom:1px solid #cbd7ca;padding-bottom:3px}
+.social-link-list a:hover{color:var(--deep);border-color:var(--deep)}
+@media(max-width:640px){.contact-details{padding:10px 22px 18px}.email-address{font-size:19px!important}.social-link-list{gap:10px 16px}}
